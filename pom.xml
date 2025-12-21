@@ -47,6 +47,11 @@
             
     <module>it.tests</module>
             
+<<<<<<< HEAD
+=======
+    <module>dispatcher</module>
+            
+>>>>>>> 076e29cdef686cfce08f6f7f6a87891195941915
     <module>ui.tests</module>
       
   </modules>
@@ -335,6 +340,7 @@ Bundle-DocURL:
           </executions>
                               
           <dependencies>
+<<<<<<< HEAD
 		  
 			<dependency>
                                           
@@ -345,6 +351,8 @@ Bundle-DocURL:
               <version>0.0.1-SNAPSHOT</version>
                                       
             </dependency>
+=======
+>>>>>>> 076e29cdef686cfce08f6f7f6a87891195941915
                                     
             <dependency>
                                           
